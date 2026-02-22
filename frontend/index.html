@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Group Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Group Management Module</h1>
+
+    <div class="card">
+      <h2>Auth</h2>
+
+      <div class="grid">
+        <div>
+          <h3>Register</h3>
+          <input id="r_name" placeholder="Name" />
+          <input id="r_email" placeholder="Email" />
+          <input id="r_password" type="password" placeholder="Password" />
+          <button onclick="register()">Register</button>
+        </div>
+
+        <div>
+          <h3>Login</h3>
+          <input id="l_email" placeholder="Email" />
+          <input id="l_password" type="password" placeholder="Password" />
+          <button onclick="login()">Login</button>
+          <button class="secondary" onclick="logout()">Logout</button>
+        </div>
+      </div>
+
+      <p class="msg" id="auth_msg"></p>
+    </div>
+
+    <div class="card">
+      <h2>Create Group</h2>
+      <input id="g_name" placeholder="Group name" />
+      <input id="g_desc" placeholder="Description (optional)" />
+      <button onclick="createGroup()">Create</button>
+      <p class="msg" id="group_msg"></p>
+    </div>
+
+    <div class="card">
+      <h2>Your Groups</h2>
+      <button class="secondary" onclick="loadGroups()">Refresh</button>
+      <div id="groups_list"></div>
+    </div>
+
+    <div class="card">
+      <h2>Selected Group</h2>
+      <div id="selected_group"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
